@@ -80,7 +80,10 @@ mvn clean package
 ### 2. 빌드된 jar 파일을 실행합니다.
 
 ```java
-java -jar target/trippaw.jar --initAll
+java -jar TripPaw-0.0.1-SNAPSHOT.jar \
+  --spring.config.location=file:/home/ubuntu/config/application-prod.properties \
+  --spring.profiles.active=prod \
+  --initAll
 ```
 
 `--initAll` 옵션은 jar 실행 뒤에 반드시 붙여야 초기화가 실행됩니다.
