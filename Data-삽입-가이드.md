@@ -46,7 +46,7 @@ mvnw.cmd
 src/
 ```
 
-### ▶️ 2. 실행 명령 (초기이터 삽입)
+### ▶️ 2. 실행 명령 (초기 데이터 삽입)
 
 ```bash
 ./mvnw spring-boot:run -Dspring-boot.run.arguments=--initAl
