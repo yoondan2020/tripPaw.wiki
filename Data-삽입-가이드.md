@@ -97,7 +97,7 @@ java -jar target/trippaw.jar --initAll
 Program arguments: --initAll
 ```
 
-1. 저장 후 실행 (Shift + F10)
+4. 저장 후 실행 (Shift + F10)
 
 <br /><br />
 
