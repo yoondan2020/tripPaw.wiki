@@ -18,6 +18,7 @@ TripPaw는 `--initAll` 옵션을 주었을 때만 초기화를 실행합니다.
 ```
 [INIT] === 초기화 순차 실행 시작 ===
 
+→ 멤버(관리자, 테스트 계정)
 → 뱃지
 → 템플릿
 → 장소 (여기서 약 4시간 소요)
@@ -81,8 +82,6 @@ mvn clean package
 
 ```java
 java -jar TripPaw-0.0.1-SNAPSHOT.jar \
-  --spring.config.location=file:/home/ubuntu/config/application-prod.properties \
-  --spring.profiles.active=prod \
   --initAll
 ```
 
@@ -124,7 +123,7 @@ TripPaw의 장소 데이터는 **공공데이터 API를 통해 장소 정보를 
 ## ❗ 참고사항 
 📢  --initAll 옵션이 없으면 데이터는 삽입되지 않습니다.
 
-📑 실행 순서: 뱃지 → 템플릿 → 장소 → 도장
+📑 실행 순서: 멤버 → 뱃지 → 템플릿 → 장소 → 도장
 
 🚨 각 initializer는 순차적으로 실행되며, **순서가 바뀌면 의존 관계 문제가 발생**할 수 있습니다.
 
